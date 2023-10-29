@@ -4,5 +4,8 @@
 
 - Ubuntu 22.04 (Jammy Jellyfish)
 - Kubernetes v1.28
-- python (discord.py + click)
+- python
+  - python modules
+  - discord.py + click
+  - pytest, pylint, black formatter
 - Github Actions
