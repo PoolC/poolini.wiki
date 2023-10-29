@@ -4,5 +4,5 @@
 
 - Ubuntu 22.04 (Jammy Jellyfish)
 - Kubernetes v1.28
-- python
+- python (discord.py + click)
 - Github Actions
